@@ -33,7 +33,16 @@ Exemple:
 
 def invert_text(text_chain:str):
     # Write here your code
-    pass
+    # Cadena donde construiremos el texto invertido
+    resultado = ""
+
+    # Recorremos cada carácter de la cadena original
+    for caracter in text_chain:
+        # Colocamos cada carácter delante de lo acumulado asi el orden final queda invertido
+        resultado = caracter + resultado
+
+    # Devolvemos la cadena ya invertida
+    return resultado
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script

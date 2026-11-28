@@ -35,7 +35,11 @@ Exemple:
 
 def count_vowels(text_chain:str):
     # Write here your code
-    pass
+    contador = 0
+    for caracter in text_chain:
+        if caracter in "aeiouAEIOU":
+            contador += 1
+    return contador
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script

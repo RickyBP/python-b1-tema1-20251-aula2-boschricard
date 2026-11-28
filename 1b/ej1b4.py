@@ -66,7 +66,13 @@ import numpy as np
 
 def results(list_numbers):
     # Write here your code
-    pass
+    media = round(np.mean(list_numbers), 2)
+    desviacion = round(np.std(list_numbers), 2)
+
+    print(f"Average: {media}")
+    print(f"Standard deviation: {desviacion}")
+
+    return media, desviacion
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script 
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
